@@ -1,7 +1,16 @@
-export const APP_VERSION = 'v1.1.0';
-export const LAST_UPDATED = '2026-12-25';
+export const APP_VERSION = 'v1.1.1';
+export const LAST_UPDATED = '2026-12-26';
 
 export const RELEASE_NOTES = [
+  {
+    version: 'v1.1.1',
+    date: '2026-12-26',
+    title: '슈퍼 스포츠 제비오 후쿠야 히로시마역앞점 (수영복 면세) 추가',
+    changes: [
+      '히로시마역 남쪽 출구 도보 2분 후쿠야 백화점 5층 [슈퍼 스포츠 제비오] 추가 (TAX FREE 면세 대응 · 세전 5,000엔↑ · 연중 성인/주니어/강습용 수영복 상시 판매)',
+      'Day 2 오후 보너스 쇼핑 선택 옵션 및 장소·맛집 탭에 모두 반영',
+    ],
+  },
   {
     version: 'v1.1.0',
     date: '2026-12-25',
